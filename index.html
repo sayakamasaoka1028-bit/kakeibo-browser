@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>家計簿 （完全版）</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>💖 家計簿アプリ 💖</h1>
+
+  <div class="category-input" id="categories">
+    <div class="category" data-name="食費">
+      <h2>食費</h2>
+      <label>予算: <input type="number" class="budget" placeholder="例: 5000"></label>
+      <label>支出日付: <input type="date" class="date"></label>
+      <label>支出金額: <input type="number" class="expense" placeholder="例: 1200"></label>
+      <button class="addBtn">追加</button>
+      <div class="summary">使った: 0円 残金: 0円</div>
+    </div>
+
+    <div class="category" data-name="交通">
+      <h2>交通</h2>
+      <label>予算: <input type="number" class="budget" placeholder="例: 10000"></label>
+      <label>支出日付: <input type="date" class="date"></label>
+      <label>支出金額: <input type="number" class="expense" placeholder="例: 3000"></label>
+      <button class="addBtn">追加</button>
+      <div class="summary">使った: 0円 残金: 0円</div>
+    </div>
+
+    <div class="category" data-name="娯楽">
+      <h2>娯楽</h2>
+      <label>予算: <input type="number" class="budget" placeholder="例: 5000"></label>
+      <label>支出日付: <input type="date" class="date"></label>
+      <label>支出金額: <input type="number" class="expense" placeholder="例: 2000"></label>
+      <button class="addBtn">追加</button>
+      <div class="summary">使った: 0円 残金: 0円</div>
+    </div>
+
+    <div class="category" data-name="その他">
+      <h2>その他</h2>
+      <label>予算: <input type="number" class="budget" placeholder="例: 3000"></label>
+      <label>支出日付: <input type="date" class="date"></label>
+      <label>支出金額: <input type="number" class="expense" placeholder="例: 500"></label>
+      <button class="addBtn">追加</button>
+      <div class="summary">使った: 0円 残金: 0円</div>
+    </div>
+  </div>
+
+  <h2 style="text-align:center; margin-top:30px;">カテゴリ別残金グラフ</h2>
+  <canvas id="budgetChart" width="400" height="200"></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
